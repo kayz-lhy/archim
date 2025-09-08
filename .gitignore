@@ -1,0 +1,13 @@
+# Rust
+/target/
+**/*.rs.bk
+**/*.log
+Cargo.lock
+
+# OS生成文件
+.DS_Store
+Thumbs.db
+
+# IDE生成文件
+.idea/
+.vscode/
